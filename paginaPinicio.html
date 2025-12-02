@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>G Class - Inicio</title>
+  <link rel="stylesheet" href="estilosGClass.css">
+  <link rel="stylesheet" href="hamburguesaGClass.css">
+  <link rel="shortcut icon" href="imagenes/G.png" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <script src="wow.min.js" defer></script>
+  <script>new WOW().init();</script>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo-wrap">
+        <a href="paginaPinicio.html" class="logo-link">
+          <img src="imagenes/G.png" alt="G Class" class="logo">
+        </a>
+      </div>
+
+      <div class="desktop-nav">
+        <ul class="desktop-nav-list">
+          <li><a href="sobreMi.html">Sobre mí</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="portafolio.html">Portafolio</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+        <div class="nav-underline"></div>
+      </div>
+
+      <!-- Menú hamburguesa (móvil/tablet) -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="button_container" aria-label="Abrir menú">
+        <span class="top"></span>
+        <span class="middle"></span>
+        <span class="bottom"></span>
+      </label>
+
+      <div class="overlay" id="overlay">
+        <nav class="overlay-menu">
+          <ul>
+            <li><a href="paginaPinicio.html">Inicio</a></li>
+            <li><a href="sobreMi.html">Sobre mí</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="portafolio.html">Portafolio</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero center-vertical">
+      <div class="hero-content">
+        <div class="hero-logo-wrap">
+          <img src="imagenes/logo G CLASS.png" alt="G Class" class="hero-logo">
+        </div>
+        <h1 class="teaser">Diseño elegante, resultados excelentes</h1>
+        <div class="hero-cta">
+          <a href="#portafolio" class="boton btn-primario">Ver Proyectos</a>
+          <a href="contacto.html" class="boton btn-outline">Contacto</a>
+        </div>
+        <!-- Enlace CV -->
+        <div class="cv-inline">
+          <a href="cv.html" class="boton btn-cv" aria-label="Ver CV (próximamente)">Descargar CV</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Servicios -->
+    <section id="servicios" class="section servicios-seccion">
+      <div class="container">
+        <h2 class="section-title">Servicios</h2>
+        <div class="services-grid">
+          <div class="service-card wow animate__animated animate__fadeInUp" data-wow-delay="0s">
+            <div class="service-icon">
+              <i class="fa fa-code" aria-hidden="true"></i>
+            </div>
+            <h3 class="service-title">Desarrollo Web</h3>
+            <p class="service-text">Sitios eficientes, claros y adaptables.</p>
+          </div>
+
+          <div class="service-card wow animate__animated animate__fadeInUp" data-wow-delay="0.15s">
+            <div class="service-icon">
+              <i class="fa fa-gamepad" aria-hidden="true"></i>
+            </div>
+            <h3 class="service-title">Desarrollo de Videojuegos</h3>
+            <p class="service-text">Prototipos y mecánicas en Unity.</p>
+          </div>
+
+            <div class="service-card wow animate__animated animate__fadeInUp" data-wow-delay="0.30s">
+            <div class="service-icon">
+              <i class="fa fa-terminal" aria-hidden="true"></i>
+            </div>
+            <h3 class="service-title">Programación</h3>
+            <p class="service-text">Lógica y soluciones claras.</p>
+          </div>
+
+          <div class="service-card wow animate__animated animate__fadeInUp" data-wow-delay="0.45s">
+            <div class="service-icon">
+              <i class="fa fa-paint-brush" aria-hidden="true"></i>
+            </div>
+            <h3 class="service-title">Diseño UI</h3>
+            <p class="service-text">Interfaz estética y funcional.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portafolio / Trabajos -->
+    <section id="portafolio" class="section">
+      <div class="container">
+        <h2 class="section-title">Trabajos destacados</h2>
+        <div class="projects-grid">
+          <a href="portafolio.html" class="project-card wow animate__animated animate__fadeInUp" data-wow-delay="0s">
+            <figure>
+              <img src="imagenes/missileCommand.jpg" alt="Proyecto Missile Command">
+              <figcaption>Missile Command</figcaption>
+            </figure>
+          </a>
+          <a href="portafolio.html" class="project-card wow animate__animated animate__fadeInUp" data-wow-delay="0.15s">
+            <figure>
+              <img src="imagenes/terreno1.png" alt="Proyecto Terreno 3D">
+              <figcaption>Terreno 3D</figcaption>
+            </figure>
+          </a>
+          <a href="portafolio.html" class="project-card wow animate__animated animate__fadeInUp" data-wow-delay="0.30s">
+            <figure>
+              <img src="imagenes/JuegoUnity1.png" alt="Proyecto Juego Unity">
+              <figcaption>Juego Unity</figcaption>
+            </figure>
+          </a>
+          <a href="portafolio.html" class="project-card wow animate__animated animate__fadeInUp" data-wow-delay="0.45s">
+            <figure>
+              <img src="imagenes/tictactoe.png" alt="Proyecto Tic Tac Toe">
+              <figcaption>Tic Tac Toe</figcaption>
+            </figure>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section padding">
+      <div class="container">
+        <p class="about-teaser">
+          Diseño minimalista y sofisticado pensado para comunicar claridad y profesionalismo en cada proyecto
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto">
+    <div class="footer">
+      <div class="row social">
+        <a href="https://www.facebook.com/Mateo Gordon" target="_blank" aria-label="facebook">
+          <i class="fa fa-facebook"></i>
+        </a>
+        <a href="https://www.instagram.com/_mateo_10_g" target="_blank" aria-label="instagram">
+          <i class="fa fa-instagram"></i>
+        </a>
+        <a href="https://www.t.me/MateoG27" target="_blank" aria-label="telegram">
+          <i class="fa fa-paper-plane"></i>
+        </a>
+      </div>
+      <div class="row links">
+        <a href="mailto:mgordon@estud.usfq.edu.ec">mgordon@estud.usfq.edu.ec</a>
+        <span aria-hidden="true"> · </span>
+        <a href="tel:+593998582970">0998582970</a>
+      </div>
+      <div class="row copy">
+        © 2025 G Class — Diseño minimalista y elegante
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

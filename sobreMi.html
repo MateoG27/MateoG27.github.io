@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>G Class - Sobre mí</title>
+
+  <!-- CSS principal compartido -->
+  <link rel="stylesheet" href="estilosGClass.css">
+  <link rel="stylesheet" href="hamburguesaGClass.css">
+
+  <link rel="shortcut icon" href="imagenes/G.png" type="image/x-icon">
+
+  <!-- Librerías ya usadas en la página principal -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <script src="wow.min.js" defer></script>
+  <script>new WOW().init();</script>
+</head>
+<body>
+  <!-- Header idéntico -->
+  <header>
+    <nav>
+      <div class="logo-wrap">
+        <a href="paginaPinicio.html" class="logo-link">
+          <img src="imagenes/G.png" alt="G Class" class="logo">
+        </a>
+      </div>
+
+      <div class="desktop-nav">
+        <ul class="desktop-nav-list">
+          <li><a href="sobreMi.html" class="active" aria-current="page">Sobre mí</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="portafolio.html">Portafolio</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+        <div class="nav-underline"></div>
+      </div>
+
+      <!-- Menú hamburguesa -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="button_container" aria-label="Abrir menú">
+        <span class="top"></span>
+        <span class="middle"></span>
+        <span class="bottom"></span>
+      </label>
+
+      <div class="overlay" id="overlay">
+        <nav class="overlay-menu">
+          <ul>
+            <li><a href="paginaPinicio.html">Inicio</a></li>
+            <li><a href="sobreMi.html" aria-current="page">Sobre mí</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="portafolio.html">Portafolio</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Sección Sobre mí -->
+    <section class="section sobre-mi-section" id="sobre-mi">
+      <div class="container">
+        <h1 class="section-title wow animate__animated animate__fadeInDown">
+          Sobre mí
+        </h1>
+        <span class="section-title-underline"></span>
+
+        <div class="profile-flex wow animate__animated animate__fadeInUp" data-wow-delay="0.1s">
+          <figure class="profile-photo-wrapper">
+            <!-- Reemplaza fotoPerfil.jpg por tu archivo real -->
+            <img src="imagenes/CEO GClass.jpg" alt="Foto de Mateo Gordón" class="profile-photo">
+          </figure>
+
+            <div class="profile-info">
+              <h2 class="profile-role">CEO</h2>
+              <span class="profile-role-underline"></span>
+              <p class="profile-name">Mateo Gordón</p>
+            </div>
+        </div>
+
+        <div class="profile-description wow animate__animated animate__fadeInUp" data-wow-delay="0.25s">
+          <p>
+            Soy el fundador de G CLASS, una marca dedicada al diseño y desarrollo de aplicaciones y sitios web elegantes y funcionales.
+            Mi objetivo es transformar ideas en experiencias digitales únicas, combinando excelencia, profesionalismo y un estilo minimalista
+            que resalta el valor de cada proyecto. Confía en G CLASS para llevar tu presencia digital al siguiente nivel.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer idéntico -->
+  <footer id="contacto">
+    <div class="footer">
+      <div class="row social">
+        <a href="https://www.facebook.com/Mateo Gordon" target="_blank" aria-label="facebook">
+          <i class="fa fa-facebook"></i>
+        </a>
+        <a href="https://www.instagram.com/_mateo_10_g" target="_blank" aria-label="instagram">
+          <i class="fa fa-instagram"></i>
+        </a>
+        <a href="https://www.t.me/MateoG27" target="_blank" aria-label="telegram">
+          <i class="fa fa-paper-plane"></i>
+        </a>
+      </div>
+
+      <div class="row links">
+        <a href="mailto:mgordon@estud.usfq.edu.ec">mgordon@estud.usfq.edu.ec</a>
+        <span aria-hidden="true"> · </span>
+        <a href="tel:+593998582970">0998582970</a>
+      </div>
+
+      <div class="row copy">
+        © 2025 G Class — Diseño minimalista y elegante
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

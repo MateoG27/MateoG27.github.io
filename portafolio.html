@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>G Class - Portafolio</title>
+
+  <link rel="stylesheet" href="estilosGClass.css">
+  <link rel="stylesheet" href="hamburguesaGClass.css">
+  <link rel="shortcut icon" href="imagenes/G.png" type="image/x-icon">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <script src="wow.min.js" defer></script>
+  <script>new WOW().init();</script>
+</head>
+<body>
+  <!-- Header idéntico -->
+  <header>
+    <nav>
+      <div class="logo-wrap">
+        <a href="paginaPinicio.html" class="logo-link">
+          <img src="imagenes/G.png" alt="G Class" class="logo">
+        </a>
+      </div>
+
+      <div class="desktop-nav">
+        <ul class="desktop-nav-list">
+          <li><a href="sobreMi.html">Sobre mí</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="portafolio.html" class="active" aria-current="page">Portafolio</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+        <div class="nav-underline"></div>
+      </div>
+
+      <!-- Menú hamburguesa -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="button_container" aria-label="Abrir menú">
+        <span class="top"></span>
+        <span class="middle"></span>
+        <span class="bottom"></span>
+      </label>
+
+      <div class="overlay" id="overlay">
+        <nav class="overlay-menu">
+          <ul>
+            <li><a href="paginaPinicio.html">Inicio</a></li>
+            <li><a href="sobreMi.html">Sobre mí</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="portafolio.html" aria-current="page">Portafolio</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section portafolio-page-section" id="portafolio">
+      <div class="container">
+        <h1 class="section-title wow animate__animated animate__fadeInDown">Portafolio</h1>
+        <span class="section-title-underline"></span>
+
+        <div class="portfolio-list">
+
+          <!-- Proyecto 1 -->
+          <article class="portfolio-item wow animate__animated animate__fadeInLeft" data-wow-delay="0s">
+            <div class="portfolio-media">
+              <div class="portfolio-image-frame">
+                <img src="imagenes/missileCommand.jpg" alt="Missile Command" class="portfolio-image">
+              </div>
+            </div>
+            <div class="portfolio-content">
+              <h2 class="portfolio-title">Missile Command</h2>
+              <p class="portfolio-text">
+                Juego arcade centrado en reacción y estrategia defensiva. Enfatiza claridad visual, respuestas inmediatas y rondas emocionantes. El jugador debe defender sus bases destruyendo la lluvia de misiles que vienen. Cuenta con una interfaz facil de entender y divertida para el usuario.
+              </p>
+              <a href="detalle-missile-command.html" class="portfolio-btn">Ver detalles</a>
+            </div>
+          </article>
+
+          <!-- Proyecto 2 -->
+          <article class="portfolio-item wow animate__animated animate__fadeInRight" data-wow-delay="0.15s">
+            <div class="portfolio-media">
+              <div class="portfolio-image-frame">
+                <img src="imagenes/terreno1.png" alt="Terreno procedural" class="portfolio-image">
+              </div>
+            </div>
+            <div class="portfolio-content">
+              <h2 class="portfolio-title">Terreno Natural</h2>
+              <p class="portfolio-text">
+                Generación de ambientes naturales optimizados: mezcla de topografía dinámica y vegetación distribuida con criterio de rendimiento.
+                Prioriza exploración fluida y base escalable para añadir biomas, efectos y lógica ambiental avanzada, que puede ser utilizados en videojuegos 3D y de mundo abierto.
+              </p>
+              <a href="detalle-terreno.html" class="portfolio-btn">Ver detalles</a>
+            </div>
+          </article>
+
+          <!-- Proyecto 3 -->
+          <article class="portfolio-item wow animate__animated animate__fadeInLeft" data-wow-delay="0.30s">
+            <div class="portfolio-media">
+              <div class="portfolio-image-frame">
+                <img src="imagenes/JuegoUnity1.png" alt="Juego Unity" class="portfolio-image">
+              </div>
+            </div>
+            <div class="portfolio-content">
+              <h2 class="portfolio-title">Hollowwoods</h2>
+              <p class="portfolio-text">
+                Videojuego 3D creado en Unity. Donde el jugador debe escapar y sobrevivir en un bosque oscuro y tenebroso lleno de monstruos agresivos. El desarrollo del videojuego cuenta con programación de comportamientos del player, enemigos, armas, etc. El desarrollo del nivel 3D es misterioso y espelusnante para dar el enforque de juego de terror y supervivencia. Cuanta con UI para ayudar al jugador a entender su entorno y poder sobrevivir.
+              </p>
+              <a href="detalle-unity.html" class="portfolio-btn">Ver detalles</a>
+            </div>
+          </article>
+
+          <!-- Proyecto 4 -->
+          <article class="portfolio-item wow animate__animated animate__fadeInRight" data-wow-delay="0.45s">
+            <div class="portfolio-media">
+              <div class="portfolio-image-frame">
+                <img src="imagenes/tictactoe.png" alt="Tic Tac Toe" class="portfolio-image">
+              </div>
+            </div>
+            <div class="portfolio-content">
+              <h2 class="portfolio-title">Tic Tac Toe</h2>
+              <p class="portfolio-text">
+                Juego 3 en raya virtual, con implementación minimalista de un clásico, utiliza una  lógica clara, detección de estados y micro‑interacciones pensadas para feedback instantáneo.
+                Es un demo divertido para jugar con amigos o contra la IA de la computadora. Es una fiel y mejorada version del clasico.
+              </p>
+              <a href="detalle-tictactoe.html" class="portfolio-btn">Ver detalles</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer idéntico -->
+  <footer id="contacto">
+    <div class="footer">
+      <div class="row social">
+        <a href="https://www.facebook.com/Mateo Gordon" target="_blank" aria-label="facebook">
+          <i class="fa fa-facebook"></i>
+        </a>
+        <a href="https://www.instagram.com/_mateo_10_g" target="_blank" aria-label="instagram">
+          <i class="fa fa-instagram"></i>
+        </a>
+        <a href="https://www.t.me/MateoG27" target="_blank" aria-label="telegram">
+          <i class="fa fa-paper-plane"></i>
+        </a>
+      </div>
+      <div class="row links">
+        <a href="mailto:mgordon@estud.usfq.edu.ec">mgordon@estud.usfq.edu.ec</a>
+        <span aria-hidden="true"> · </span>
+        <a href="tel:+593998582970">0998582970</a>
+      </div>
+      <div class="row copy">
+        © 2025 G Class — Diseño minimalista y elegante
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

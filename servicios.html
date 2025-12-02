@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>G Class - Servicios</title>
+
+  <link rel="stylesheet" href="estilosGClass.css">
+  <link rel="stylesheet" href="hamburguesaGClass.css">
+  <link rel="shortcut icon" href="imagenes/G.png" type="image/x-icon">
+
+  <!-- Librerías compartidas -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <script src="wow.min.js" defer></script>
+  <script>new WOW().init();</script>
+</head>
+<body>
+  <!-- Header idéntico -->
+  <header>
+    <nav>
+      <div class="logo-wrap">
+        <a href="paginaPinicio.html" class="logo-link">
+          <img src="imagenes/G.png" alt="G Class" class="logo">
+        </a>
+      </div>
+
+      <div class="desktop-nav">
+        <ul class="desktop-nav-list">
+          <li><a href="sobreMi.html">Sobre mí</a></li>
+          <li><a href="servicios.html" class="active" aria-current="page">Servicios</a></li>
+          <li><a href="portafolio.html">Portafolio</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+        <div class="nav-underline"></div>
+      </div>
+
+      <!-- Menú hamburguesa -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="button_container" aria-label="Abrir menú">
+        <span class="top"></span>
+        <span class="middle"></span>
+        <span class="bottom"></span>
+      </label>
+
+      <div class="overlay" id="overlay">
+        <nav class="overlay-menu">
+          <ul>
+            <li><a href="paginaPinicio.html">Inicio</a></li>
+            <li><a href="sobreMi.html">Sobre mí</a></li>
+            <li><a href="servicios.html" aria-current="page">Servicios</a></li>
+            <li><a href="portafolio.html">Portafolio</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section servicios-page-section" id="servicios">
+      <div class="container">
+        <h1 class="section-title wow animate__animated animate__fadeInDown">Servicios</h1>
+        <span class="section-title-underline"></span>
+
+        <div class="services-page-grid">
+          <!-- Desarrollo Web -->
+          <article class="service-area-card wow animate__animated animate__zoomIn" data-wow-delay="0s">
+            <h2 class="service-area-title">Desarrollo Web</h2>
+            <div class="service-image-frame">
+              <img src="imagenes/desarrolloWeb.png" alt="Desarrollo Web" class="service-image">
+            </div>
+            <p class="service-area-text">
+              Construyo sitios y aplicaciones web rápidos, escalables y elegantes, con una arquitectura clara, rendimiento optimizado
+              y diseño centrado en la conversión para potenciar tu presencia digital.
+            </p>
+          </article>
+
+          <!-- Desarrollo de Videojuegos -->
+          <article class="service-area-card wow animate__animated animate__zoomIn" data-wow-delay="0.12s">
+            <h2 class="service-area-title">Desarrollo de Videojuegos</h2>
+            <div class="service-image-frame">
+              <img src="imagenes/Unity.jpg" alt="Desarrollo de Videojuegos" class="service-image">
+            </div>
+            <p class="service-area-text">
+              Prototipos y experiencias interactivas en Unity: mecánicas precisas, interactividad y ambientación inmersiva
+              que refuerza la narrativa y jugabilidad desde el primer minuto.
+            </p>
+          </article>
+
+          <!-- Programación -->
+          <article class="service-area-card wow animate__animated animate__zoomIn" data-wow-delay="0.24s">
+            <h2 class="service-area-title">Programación</h2>
+            <div class="service-image-frame">
+              <img src="imagenes/programacion.png" alt="Programación" class="service-image">
+            </div>
+            <p class="service-area-text">
+              Resolución de problemas con código limpio y modular. Patrones coherentes, legibilidad y atención al detalle
+              para reducir errores y facilitar evolución continua del producto.
+            </p>
+          </article>
+
+          <!-- Diseño UI -->
+          <article class="service-area-card wow animate__animated animate__zoomIn" data-wow-delay="0.36s">
+            <h2 class="service-area-title">Diseño UX</h2>
+            <div class="service-image-frame">
+              <img src="imagenes/CertificadoCoursera.png" alt="Diseño UI" class="service-image">
+            </div>
+            <p class="service-area-text">
+              Interfaces minimalistas que tienen en cuenta la experiencia del usuario y comunican valor: jerarquía tipográfica, color estratégico y micro‑interacciones
+              suaves que elevan la experiencia y fortalecen tu marca.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer idéntico -->
+  <footer id="contacto">
+    <div class="footer">
+      <div class="row social">
+        <a href="https://www.facebook.com/Mateo Gordon" target="_blank" aria-label="facebook">
+          <i class="fa fa-facebook"></i>
+        </a>
+        <a href="https://www.instagram.com/_mateo_10_g" target="_blank" aria-label="instagram">
+          <i class="fa fa-instagram"></i>
+        </a>
+        <a href="https://www.t.me/MateoG27" target="_blank" aria-label="telegram">
+          <i class="fa fa-paper-plane"></i>
+        </a>
+      </div>
+      <div class="row links">
+        <a href="mailto:mgordon@estud.usfq.edu.ec">mgordon@estud.usfq.edu.ec</a>
+        <span aria-hidden="true"> · </span>
+        <a href="tel:+593998582970">0998582970</a>
+      </div>
+      <div class="row copy">
+        © 2025 G Class — Diseño minimalista y elegante
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

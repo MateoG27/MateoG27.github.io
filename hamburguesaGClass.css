@@ -1,0 +1,165 @@
+.button_container {
+  position: fixed;
+  top: 5%;
+  right: 5%;
+  height: 27px;
+  width: 35px;
+  cursor: pointer;
+  z-index: 100;
+  transition: opacity .25s ease;
+}
+.button_container:hover {
+  opacity: .8;
+}
+
+/* Las 3 barras del menu*/
+.button_container span {
+  background: #ffffff;
+  height: 5px;
+  width: 100%;
+  position: absolute;
+  left: 0;
+  border-radius: 3px;
+  transition: all .35s ease;
+}
+.button_container span.top { top: 0; }
+.button_container span.middle { top: 11px; }
+.button_container span.bottom { top: 22px; }
+
+.overlay {
+  position: fixed;
+  background: #5a5a59; 
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 0%;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .35s, visibility .35s, height .35s;
+  overflow: hidden;
+  z-index: 90;
+}
+
+.menu-toggle {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  clip: rect(0 0 0 0);
+  overflow: hidden;
+}
+
+.menu-toggle:checked ~ .overlay {
+  height: 100%;
+  opacity: 0.95;
+  visibility: visible;
+}
+
+/* cuando este abierto se cambia a una x*/
+.menu-toggle:checked + .button_container span.top {
+  transform: translateY(11px) rotate(45deg);
+  background: #FFF;
+}
+.menu-toggle:checked + .button_container span.middle {
+  opacity: 0;
+  background: #FFF;
+}
+.menu-toggle:checked + .button_container span.bottom {
+  transform: translateY(-11px) rotate(-45deg);
+  background: #FFF;
+}
+
+.overlay nav {
+  position: relative;
+  height: 70%;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 50px;
+  font-family: 'Saira', Arial, sans-serif;
+  font-weight: 400;
+  text-align: center;
+}
+
+.overlay ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  display: block;
+  width: 100%;
+  max-width: 560px;
+}
+.overlay ul li {
+  display: block;
+  height: auto;
+  min-height: 50px;
+  position: relative;
+  opacity: 0;
+  padding: 1rem 0;
+}
+
+.overlay ul li a {
+  display: block;
+  position: relative;
+  color: #FFF;
+  text-decoration: none;
+  overflow: hidden;
+  font-family: 'Saira', Arial, sans-serif;
+  font-size: 2rem;
+  padding: 0.25rem 1rem;
+}
+
+.overlay ul li a:after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0%;
+  transform: translateX(-50%);
+  height: 3px;
+  background: #FFF;
+  transition: width .35s;
+}
+.overlay ul li a:hover:after,
+.overlay ul li a:focus:after,
+.overlay ul li a:active:after {
+  width: 100%;
+}
+
+.overlay.open li,
+.menu-toggle:checked ~ .overlay nav ~ ul li,
+.menu-toggle:checked ~ .overlay nav ul li {
+  animation: fadeInRight .45s ease forwards;
+}
+
+/* animacion uno por uno*/
+.menu-toggle:checked ~ .overlay nav ul li:nth-of-type(1) { animation-delay: .15s; }
+.menu-toggle:checked ~ .overlay nav ul li:nth-of-type(2) { animation-delay: .23s; }
+.menu-toggle:checked ~ .overlay nav ul li:nth-of-type(3) { animation-delay: .31s; }
+.menu-toggle:checked ~ .overlay nav ul li:nth-of-type(4) { animation-delay: .39s; }
+.menu-toggle:checked ~ .overlay nav ul li:nth-of-type(5) { animation-delay: .47s; }
+
+@keyframes fadeInRight {
+  0% { opacity: 0; left: 20%; position: relative; }
+  100% { opacity: 1; left: 0; position: relative; }
+}
+
+/* mostrar menu solo en celular y tablet*/
+@media (min-width: 1025px) {
+  .button_container {
+    display: none;
+  }
+  .overlay {
+    display: none;
+  }
+}
+
+
+@media (max-width: 1024px) {
+  .button_container { display: block; }
+  .overlay { display: block; }
+  .overlay nav { font-size: 34px; }
+  .button_container { top: 5%; right: 6%; }
+  .overlay ul { max-width: 360px; }
+}
